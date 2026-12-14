@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.amplify/
+.env
+.env.*
+amplify_outputs.json
+.DS_Store
+*.log
+!.evidence/**
